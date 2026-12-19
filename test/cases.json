@@ -1,0 +1,61 @@
+{
+ "tests": [
+  {
+   "in": {
+    "log": "Dec 19 10:00:01 fw kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=198.51.100.66 DST=203.0.113.20 LEN=44 TTL=241 PROTO=TCP SPT=40000 DPT=21 WINDOW=1024 SYN\nDec 19 10:01:01 fw kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=198.51.100.66 DST=203.0.113.20 LEN=44 TTL=241 PROTO=TCP SPT=40001 DPT=22 WINDOW=1024 SYN\nDec 19 10:02:01 fw kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=198.51.100.66 DST=203.0.113.20 LEN=44 TTL=241 PROTO=TCP SPT=40002 DPT=23 WINDOW=1024 SYN\nDec 19 10:03:01 fw kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=198.51.100.66 DST=203.0.113.20 LEN=44 TTL=241 PROTO=TCP SPT=40003 DPT=25 WINDOW=1024 SYN\nDec 19 10:04:01 fw kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=198.51.100.66 DST=203.0.113.20 LEN=44 TTL=241 PROTO=TCP SPT=40004 DPT=80 WINDOW=1024 SYN\nDec 19 10:05:01 fw kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=198.51.100.66 DST=203.0.113.20 LEN=44 TTL=241 PROTO=TCP SPT=40005 DPT=110 WINDOW=1024 SYN\nDec 19 10:06:01 fw kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=198.51.100.66 DST=203.0.113.20 LEN=44 TTL=241 PROTO=TCP SPT=40006 DPT=139 WINDOW=1024 SYN\nDec 19 10:07:01 fw kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=198.51.100.66 DST=203.0.113.20 LEN=44 TTL=241 PROTO=TCP SPT=40007 DPT=443 WINDOW=1024 SYN\nDec 19 10:08:01 fw kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=198.51.100.66 DST=203.0.113.20 LEN=44 TTL=241 PROTO=TCP SPT=40008 DPT=445 WINDOW=1024 SYN\nDec 19 10:09:01 fw kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=198.51.100.66 DST=203.0.113.20 LEN=44 TTL=241 PROTO=TCP SPT=40009 DPT=1433 WINDOW=1024 SYN\nDec 19 10:10:01 fw kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=198.51.100.66 DST=203.0.113.20 LEN=44 TTL=241 PROTO=TCP SPT=40010 DPT=3306 WINDOW=1024 SYN\nDec 19 10:11:01 fw kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=198.51.100.66 DST=203.0.113.20 LEN=44 TTL=241 PROTO=TCP SPT=40011 DPT=3389 WINDOW=1024 SYN\ndate=2026-12-19 time=10:15:00 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51000 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:01 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51001 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:02 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51002 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:03 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51003 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:04 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51004 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:05 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51005 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:06 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51006 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:07 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51007 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:08 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51008 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:09 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51009 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:10 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51010 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:11 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51011 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:12 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51012 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:13 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51013 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:14 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51014 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:15 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51015 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:16 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51016 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:17 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51017 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:18 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51018 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:19 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51019 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:20 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51020 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\ndate=2026-12-19 time=10:15:21 devname=\"FG-HQ\" devid=\"FG100F0000000000\" type=\"traffic\" subtype=\"forward\" action=\"deny\" srcip=192.0.2.44 srcport=51021 dstip=203.0.113.20 dstport=22 proto=6 service=\"SSH\"\nDec 19 10:20:11 asa01 : %ASA-6-302013: Built inbound TCP connection 88123 for outside:203.0.113.99/53211 (203.0.113.99/53211) to inside:10.10.5.20/3389 (203.0.113.21/3389)\nDec 19 10:20:12 asa01 : %ASA-4-106023: Deny tcp src outside:203.0.113.77/41000 dst inside:10.10.5.20/445 by access-group \"OUTSIDE_IN\" [0x0, 0x0]\nDec 19 10:21:00 pfsense filterlog[123]: 5,,,1000000103,igb0,match,pass,in,4,0x0,,64,0,0,DF,6,tcp,60,203.0.113.150,203.0.113.20,50123,443,0,S,123,,64240,,mss\nDec 19 10:21:01 pfsense filterlog[123]: 5,,,1000000103,igb0,match,pass,in,4,0x0,,64,0,0,DF,6,tcp,60,203.0.113.151,203.0.113.20,50124,443,0,S,123,,64240,,mss\nDec 19 10:21:05 pfsense filterlog[123]: 7,,,1000000105,igb0,match,block,in,4,0x0,,240,0,0,none,17,udp,40,198.51.100.9,203.0.113.20,5353,161,20\n2026-12-19 10:22:00 DROP UDP 10.10.5.31 10.10.5.255 137 137 78 - - - - - - - RECEIVE\n2026-12-19 10:22:03 ALLOW TCP 10.10.5.31 10.10.5.10 52100 445 0 - 0 0 0 - - - SEND\nbu satır tanınmayan bir biçimde",
+    "top": 10,
+    "defact": "deny"
+   },
+   "v": {
+    "n": 41,
+    "allow": 4,
+    "deny": 37,
+    "bad": 1,
+    "scans": 1,
+    "brute": 1,
+    "risky": 1,
+    "fmt": [
+     "asa",
+     "fortigate",
+     "pfsense",
+     "ufw",
+     "windows"
+    ]
+   }
+  },
+  {
+   "in": {
+    "log": "timestamp=\"2026-12-19 11:00:01\" device_name=\"SFVH\" log_type=\"Firewall\" log_component=\"Firewall Rule\" log_subtype=\"Denied\" src_ip=198.51.100.5 src_port=41111 dst_ip=203.0.113.30 dst_port=3389 protocol=\"TCP\"\ntimestamp=\"2026-12-19 11:00:02\" device_name=\"SFVH\" log_type=\"Firewall\" log_component=\"Firewall Rule\" log_subtype=\"Allowed\" src_ip=10.0.0.15 src_port=55000 dst_ip=8.8.8.8 dst_port=53 protocol=\"UDP\"\nDec 19 11:00:03 gw kernel: IPTABLES-DROP: IN=ppp0 OUT= SRC=203.0.113.200 DST=198.51.100.1 LEN=40 PROTO=TCP SPT=6000 DPT=23\nDec 19 11:00:04 gw kernel: IPTABLES-ACCEPT: IN=ppp0 OUT=eth1 SRC=203.0.113.201 DST=10.0.0.20 LEN=60 PROTO=TCP SPT=50001 DPT=3389",
+    "top": 10
+   },
+   "v": {
+    "n": 4,
+    "allow": 2,
+    "deny": 2,
+    "risky": 1,
+    "fmt": [
+     "iptables",
+     "sophos"
+    ]
+   }
+  },
+  {
+   "in": {
+    "log": "allow,203.0.113.5,10.0.0.1,tcp,3389\ndeny,198.51.100.2,10.0.0.1,udp,161"
+   },
+   "v": {
+    "n": 2,
+    "risky": 1,
+    "fmt": [
+     "csv"
+    ]
+   }
+  },
+  {
+   "in": {
+    "log": "nothing useful here\nat all"
+   },
+   "err": "log"
+  }
+ ]
+}
